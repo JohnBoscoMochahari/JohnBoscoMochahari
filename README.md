@@ -35,6 +35,9 @@
 ---
 
 ### 📫 Connect with Me
+###           Hometown
+- 📍 Bhairabkunda, Udalguri, Assam, India
+###     Currently 
 - 📍 Guwahati, Assam, India
 - 📧 Email: **jbmochahari365@gmail.com**
 - ⚡ Open for collaboration on AI/ML, Web Dev, and IoT projects!
